@@ -252,7 +252,7 @@ window.CONSELHO = {
       "ordem": 27
     },
     {
-      "nome": "Rogério Miranda da Cunha",
+      "nome": "Vanessa Ávila",
       "segmento": "trade",
       "representa": "Associação Comercial, Industrial e Agropecuária de Vassouras – ACIAV",
       "tipo": "Titular",
@@ -261,7 +261,7 @@ window.CONSELHO = {
       "ordem": 28
     },
     {
-      "nome": "Raquel Porto",
+      "nome": "Sabrina Avila Gonçalves Sampaio",
       "segmento": "trade",
       "representa": "Associação Comercial, Industrial e Agropecuária de Vassouras – ACIAV",
       "tipo": "Suplente",
