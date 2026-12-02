@@ -248,6 +248,7 @@ section{padding:96px 0;}
 .at-card .num{font-family:'Inter',sans-serif; font-size:0.7rem; color:var(--coral); font-weight:700; letter-spacing:0.08em;}
 .at-card h3{font-size:1.2rem; margin:14px 0 10px;}
 .at-card p{font-size:0.9rem; color:var(--ink-suave);}
+.at-card .at-foto{display:block; width:calc(100% + 56px); max-width:none; height:200px; margin:-34px -28px 18px; object-fit:cover;}
 
 /* ---------- ledger (gastronomia / hospedagem) ---------- */
 .ledger{column-count:2; column-gap:48px; border-top:1px solid var(--linha); margin-top:8px;}
