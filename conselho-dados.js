@@ -14,7 +14,7 @@ window.CONSELHO = {
       "representa": "Secretária Municipal de Turismo",
       "tipo": "Titular",
       "cargo": "",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/dulce-angela.jpg",
       "ordem": 1
     },
     {
@@ -23,16 +23,16 @@ window.CONSELHO = {
       "representa": "Secretaria de Turismo",
       "tipo": "Titular",
       "cargo": "Vice-Presidente",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/vinicius-goncalves.jpg",
       "ordem": 2
     },
     {
-      "nome": "Analice Farias",
+      "nome": "Analice Faria",
       "segmento": "governo",
       "representa": "Secretaria de Turismo",
       "tipo": "Titular",
       "cargo": "2ª Secretária",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/analice-faria.jpg",
       "ordem": 3
     },
     {
@@ -59,7 +59,7 @@ window.CONSELHO = {
       "representa": "Secretaria de Cultura",
       "tipo": "Titular",
       "cargo": "",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/douglas-antonio-ribeiro.jpg",
       "ordem": 6
     },
     {
@@ -167,7 +167,7 @@ window.CONSELHO = {
       "representa": "Setor de Hospedagem",
       "tipo": "Titular",
       "cargo": "",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/alvaro-luiz-dos-reis.jpg",
       "ordem": 18
     },
     {
@@ -203,7 +203,7 @@ window.CONSELHO = {
       "representa": "Agências de Turismo",
       "tipo": "Titular",
       "cargo": "Presidente",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/wilson-de-maio.jpg",
       "ordem": 22
     },
     {
@@ -257,7 +257,7 @@ window.CONSELHO = {
       "representa": "Associação Comercial, Industrial e Agropecuária de Vassouras – ACIAV",
       "tipo": "Titular",
       "cargo": "",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/vanessa-avila.jpg",
       "ordem": 28
     },
     {
@@ -275,7 +275,7 @@ window.CONSELHO = {
       "representa": "ONGs e Associações da cadeia produtiva do turismo",
       "tipo": "Titular",
       "cargo": "",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/cintia-rozaria.jpg",
       "ordem": 30
     },
     {
@@ -293,7 +293,7 @@ window.CONSELHO = {
       "representa": "Fazendas Históricas",
       "tipo": "Titular",
       "cargo": "",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/marcelo-muller.jpg",
       "ordem": 32
     },
     {
@@ -311,7 +311,7 @@ window.CONSELHO = {
       "representa": "Universidade de Vassouras",
       "tipo": "Titular",
       "cargo": "",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/igor-dias-de-souza.jpg",
       "ordem": 34
     },
     {
