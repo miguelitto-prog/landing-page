@@ -113,7 +113,7 @@ window.CONSELHO = {
       "representa": "Secretaria de Urbanismo e Patrimônio Histórico",
       "tipo": "Titular",
       "cargo": "1ª Secretária",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/daniela-tamiozzo.jpg",
       "ordem": 12
     },
     {
@@ -185,7 +185,7 @@ window.CONSELHO = {
       "representa": "Restaurantes, Bares, Lanchonetes e Food Trucks",
       "tipo": "Titular",
       "cargo": "",
-      "foto_url": "",
+      "foto_url": "docs/conselheiros/danielle-dias-lopes-mendes.jpg",
       "ordem": 20
     },
     {
