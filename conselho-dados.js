@@ -18,7 +18,7 @@ window.CONSELHO = {
       "ordem": 1
     },
     {
-      "nome": "Vinicius Gonçalves",
+      "nome": "Vinícius Gonçalves",
       "segmento": "governo",
       "representa": "Secretaria de Turismo",
       "tipo": "Titular",
@@ -108,7 +108,7 @@ window.CONSELHO = {
       "ordem": 11
     },
     {
-      "nome": "Daniela Tamiozzo do Nascimento",
+      "nome": "Daniela Tamiozo do Nascimento",
       "segmento": "governo",
       "representa": "Secretaria de Urbanismo e Patrimônio Histórico",
       "tipo": "Titular",
@@ -162,7 +162,7 @@ window.CONSELHO = {
       "ordem": 17
     },
     {
-      "nome": "Álvaro Luiz dos Reis Fernandes de Sousa",
+      "nome": "Álvaro Luiz dos Reis Fernandes de Souza",
       "segmento": "trade",
       "representa": "Setor de Hospedagem",
       "tipo": "Titular",
@@ -180,7 +180,7 @@ window.CONSELHO = {
       "ordem": 19
     },
     {
-      "nome": "Danielle Dias Lopes Mendes",
+      "nome": "Daniela Dias Lopes Mendes",
       "segmento": "trade",
       "representa": "Restaurantes, Bares, Lanchonetes e Food Trucks",
       "tipo": "Titular",
